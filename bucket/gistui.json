@@ -1,14 +1,14 @@
 {
-    "version": "0.25.2",
+    "version": "0.25.3",
     "description": "A terminal UI for managing GitHub Gists",
     "homepage": "https://github.com/akunzai/gistui",
     "license": "MIT",
     "depends": "main/gh",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/akunzai/gistui/releases/download/v0.25.2/gistui-v0.25.2-x86_64-pc-windows-msvc.zip",
-            "hash": "54da03550f36117f65f9b6fbaab490b86a6691cc93bf27c7581d3fe8a990424c",
-            "extract_dir": "gistui-v0.25.2-x86_64-pc-windows-msvc"
+            "url": "https://github.com/akunzai/gistui/releases/download/v0.25.3/gistui-v0.25.3-x86_64-pc-windows-msvc.zip",
+            "hash": "33e3e7eb08b150055aa9bfddbf71a90ace2c051154a722183fd5e634b2337baf",
+            "extract_dir": "gistui-v0.25.3-x86_64-pc-windows-msvc"
         }
     },
     "bin": "gistui.exe",
