@@ -1,16 +1,16 @@
 {
-    "version": "0.30.1",
+    "version": "0.31.0",
     "description": "Keep skills in sync across AI coding agents",
     "homepage": "https://akunzai.github.io/skills-manager/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/akunzai/skills-manager/releases/download/v0.30.1/skills_windows_amd64.zip",
-            "hash": "78557b808e8a51a8cae3fafe29797d78a58710acdd182908bfd86fe5fff17c52"
+            "url": "https://github.com/akunzai/skills-manager/releases/download/v0.31.0/skills_windows_amd64.zip",
+            "hash": "6b6e92aadf12f11a15dfb1574437c064c40e5c71ecc8750610e87a4a884c0d04"
         },
         "arm64": {
-            "url": "https://github.com/akunzai/skills-manager/releases/download/v0.30.1/skills_windows_arm64.zip",
-            "hash": "14b3a2bc722984cd92ccf772804210b7526e43e3a2e7e38797f61b776e9c7b29"
+            "url": "https://github.com/akunzai/skills-manager/releases/download/v0.31.0/skills_windows_arm64.zip",
+            "hash": "a0cfec8c83216042baedcae0204cdf62848bb9c488141a757a77996bb0447bca"
         }
     },
     "bin": "skills.exe",
