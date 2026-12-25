@@ -1,13 +1,13 @@
 {
-  "version": "0.16.1",
+  "version": "0.17.0",
   "description": "A fast, cross-platform terminal user interface (TUI) directory comparison tool",
   "homepage": "https://github.com/akunzai/duodiff",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/akunzai/duodiff/releases/download/v0.16.1/duodiff-v0.16.1-x86_64-pc-windows-msvc.zip",
-      "hash": "b7e104b3f62225bd472a50443bd1f6fba909e12e5e0ece09defa98454d6c92ad",
-      "extract_dir": "duodiff-v0.16.1-x86_64-pc-windows-msvc"
+      "url": "https://github.com/akunzai/duodiff/releases/download/v0.17.0/duodiff-v0.17.0-x86_64-pc-windows-msvc.zip",
+      "hash": "f9ea73cdbbfc49864d467a530b1089db6f7b518f32d1181599f90967bb46a073",
+      "extract_dir": "duodiff-v0.17.0-x86_64-pc-windows-msvc"
     }
   },
   "bin": "duodiff.exe",
